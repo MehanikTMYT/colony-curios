@@ -1,0 +1,48 @@
+# neoforge.mods.toml for the Minecolonies Curios Compat 26.1.2 port.
+# Licence carried over from the original project: Unlicense (gradle.properties mod_license).
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Unlicense"
+
+[[mixins]]
+config="colony_curios.mixins.json"
+
+[[mods]]
+modId="colony_curios"
+version="1.0.0-26.1.2.1"
+displayName="Minecolonies Curios Compat"
+authors="pcbzzz"
+description='''
+Adds Curios compatibility to the MineColonies Builder's Goggles so you can see
+building outlines while the goggles are in the Curios head slot. Port of the
+Unlicense-licensed Minecolonies Curios Compat (github.com/pcbzzz/colony-curios)
+to Minecraft 26.1.2 / NeoForge with Curios API 15.x.
+'''
+
+[[dependencies.colony_curios]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2.81,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.colony_curios]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.colony_curios]]
+modId="minecolonies"
+type="required"
+versionRange="[1.1.1397-26.1.2,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.colony_curios]]
+modId="curios"
+type="required"
+versionRange="[15.0.0,)"
+ordering="AFTER"
+side="BOTH"
