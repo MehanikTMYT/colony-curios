@@ -37,6 +37,11 @@ neoForge {
     runs {
         client {
             client()
+            // Fleet QA: -PquickPlay=<world> joins a singleplayer world directly
+            // (headless visual checks, mirrors Modern-Industrialization 26.1.2).
+            if (project.hasProperty('quickPlay')) {
+                programArguments.addAll('--quickPlaySingleplayer', project.property('quickPlay').toString(), '--width', '1280', '--height', '720')
+            }
         }
         server {
             server()
